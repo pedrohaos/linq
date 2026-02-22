@@ -1,0 +1,16 @@
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\bin\Debug\net8.0-windows\LinqC#.exe
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\bin\Debug\net8.0-windows\LinqC#.deps.json
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\bin\Debug\net8.0-windows\LinqC#.runtimeconfig.json
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\bin\Debug\net8.0-windows\LinqC#.dll
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\bin\Debug\net8.0-windows\LinqC#.pdb
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC_.Form1.resources
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.csproj.GenerateResource.cache
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.AssemblyInfoInputs.cache
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.AssemblyInfo.cs
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.csproj.CoreCompileInputs.cache
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.dll
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\refint\LinqC#.dll
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.pdb
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\LinqC#.genruntimeconfig.cache
+C:\Users\Flight Simulator\source\repos\LinqC#\LinqC#\obj\Debug\net8.0-windows\ref\LinqC#.dll
